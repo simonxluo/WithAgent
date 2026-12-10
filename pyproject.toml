@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "withagent"
+version = "0.1.0"
+description = "Anthropic-aligned dual-agent long-horizon development Skill & CLI with progressive disclosure and cross-harness shared memory."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "simonxluo" }]
+keywords = ["ai-agents", "claude-code", "codex", "agent-skills", "harness-engineering", "context-tree"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = []
+
+[project.scripts]
+withagent = "withagent.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src", "withagent.bundled_skills" = "skills" }
+packages = ["withagent", "withagent.bundled_skills"]
+
+[tool.setuptools.package-data]
+"withagent.bundled_skills" = ["withagent/SKILL.md", "withagent/references/*.md"]
