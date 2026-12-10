@@ -106,12 +106,6 @@ withagent sync && withagent handoff show
 
 ---
 
-## Git Workflow Convention
-
-- **Initial push**: `init: <concise summary>` (<= 30-50 chars)
-- **Branches**: `feature/***`, `fix/***`, `<type>/***`
-- **Commits**: `<type>: <concise summary>` (<= 30-50 chars)
-
 ## License
 
 MIT
